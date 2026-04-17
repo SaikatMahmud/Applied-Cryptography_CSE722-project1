@@ -14,9 +14,9 @@ dotnet build .\EncryptedChat\EncryptedChat.csproj
 
 ## 3. Run
 
-Open two terminals from workspace root.
+Open two terminals from the workspace root.
 
-Terminal A (listener):
+Terminal A (listener) [use any free port, e.g., 9000]:
 
 ```powershell
 dotnet run --project .\EncryptedChat\EncryptedChat.csproj
